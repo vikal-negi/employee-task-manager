@@ -1,0 +1,171 @@
+"use client";
+
+import React from 'react';
+import { useAuth } from '@/hooks/useAuth';
+import { useTheme } from '@/context/ThemeContext';
+import { getBackgroundStyle, getGlamourColors, getGlassCard, GLAMOUR_COLORS } from '@/utils/glamourTheme';
+import { Users, UserCheck, CalendarDays, TrendingDown } from 'lucide-react';
+
+
+const attendanceSummary = [
+  { label: "Stylists rostered", value: "1,248", delta: "+3.1% week", icon: Users, tone: GLAMOUR_COLORS.gold },
+  { label: "On floor today", value: "1,102", delta: "+1.4% vs yesterday", icon: UserCheck, tone: GLAMOUR_COLORS.goldAccent },
+  { label: "On-site training", value: "74", delta: "+0.8% academies", icon: CalendarDays, tone: GLAMOUR_COLORS.warmGold },
+  { label: "Exceptions", value: "32", delta: "Mostly punch misses", icon: TrendingDown, tone: "#dc2626" },
+];
+
+const anomalyAlerts = [
+  {
+    title: "Spa therapist shortage",
+    detail: "Mumbai Luxury Spa · 5 therapists absent",
+    cta: "Re-route bookings",
+    tone: "bg-amber-50 text-amber-600 border border-amber-200",
+  },
+  {
+    title: "Missed punch pattern",
+    detail: "NCR Express Salons · 11 stylists impacted",
+    cta: "Auto-rectify",
+    tone: "bg-indigo-50 text-indigo-600 border border-indigo-200",
+  },
+];
+
+const shiftHealth = [
+  { name: "Colour Bar", fulfillment: 97, color: GLAMOUR_COLORS.gold },
+  { name: "Spa & Wellness", fulfillment: 92, color: GLAMOUR_COLORS.warmGold },
+  { name: "Nail Lounge", fulfillment: 88, color: GLAMOUR_COLORS.goldAccent },
+];
+
+const automationTimeline = [
+  { time: "08:30", title: "Auto shift re-balance", detail: "Rerouted 14 stylists to high-demand slots" },
+  { time: "11:10", title: "Branch compliance audit", detail: "Kochi franchise cleared" },
+  { time: "13:45", title: "POS sync", detail: "Timelog data reconciled with ESS Cloud" },
+];
+
+const AttendanceDetailsPage = () => {
+  const { isLoading } = useAuth();
+  const { theme } = useTheme();
+  const colors = getGlamourColors(theme);
+
+  if (isLoading) {
+    return (
+      <div className="flex items-center justify-center min-h-screen" style={getBackgroundStyle(theme)}>
+        <div className="h-8 w-8 border-2 border-t-transparent rounded-full animate-spin" style={{ borderColor: colors.iconGold, borderTopColor: 'transparent' }}></div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="min-h-screen py-10 px-4 sm:px-6 lg:px-10" style={getBackgroundStyle(theme)}>
+      <div className="mx-auto max-w-7xl space-y-8">
+        <section className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {attendanceSummary.map((card) => (
+            <div
+              key={card.label}
+              className="rounded-3xl p-6 shadow-lg"
+              style={getGlassCard(theme)}
+            >
+              <div className="flex items-center justify-between">
+                <p className="text-xs uppercase tracking-[0.3em]" style={{ color: colors.textLabel }}>
+                  {card.label}
+                </p>
+                <card.icon className="h-5 w-5" style={{ color: card.tone }} />
+              </div>
+              <p className="mt-4 text-3xl font-semibold" style={{ color: colors.text }}>
+                {card.value}
+              </p>
+              <p className="text-sm font-medium" style={{ color: colors.textMuted }}>
+                {card.delta}
+              </p>
+            </div>
+          ))}
+        </section>
+
+          <section className="grid gap-6 lg:grid-cols-2">
+              <div className="rounded-3xl p-6 shadow-lg" style={getGlassCard(theme)}>
+                  <div className="flex items-center justify-between">
+                      <h2 className="text-xl font-semibold" style={{ color: colors.text }}>
+                          Shift Fulfilment
+                      </h2>
+                      <span className="text-sm" style={{ color: colors.textMuted }}>
+                          Live 24h window
+                      </span>
+                  </div>
+                  <div className="mt-6 space-y-5">
+                      {shiftHealth.map((shift) => (
+                          <div key={shift.name}>
+                              <div className="flex items-center justify-between text-sm" style={{ color: colors.textMuted }}>
+                                  <p className="font-semibold" style={{ color: colors.text }}>
+                                    {shift.name}
+                              </p>
+                              <p>{shift.fulfillment}%</p>
+                          </div>
+                          <div className="mt-2 h-2 rounded-full" style={{ background: colors.border }}>
+                              <div className="h-full rounded-full" style={{ width: `${shift.fulfillment}%`, backgroundColor: shift.color }} />
+                          </div>
+                      </div>
+                  ))}
+              </div>
+          </div>
+
+          <div className="rounded-3xl p-6 shadow-lg" style={getGlassCard(theme)}>
+              <div className="flex items-center justify-between">
+                  <h2 className="text-xl font-semibold" style={{ color: colors.text }}>
+                      Live Exceptions
+                  </h2>
+                  <span className="text-sm" style={{ color: colors.textMuted }}>
+                      AI triaged
+                  </span>
+              </div>
+              <div className="mt-6 space-y-4">
+                  {anomalyAlerts.map((alert) => (
+                      <div key={alert.title} className={`rounded-2xl px-4 py-3 ${alert.tone}`}>
+                          <p className="text-sm font-semibold" style={{ color: colors.text }}>
+                              {alert.title}
+                          </p>
+                          <p className="text-xs leading-relaxed" style={{ color: colors.textMuted }}>
+                              {alert.detail}
+                          </p>
+                          <button className="mt-2 text-sm font-semibold hover:underline" style={{ color: colors.iconGold }}>
+                              {alert.cta}
+                          </button>
+                      </div>
+                  ))}
+              </div>
+          </div>
+          </section>
+
+          <section className="rounded-3xl p-6 shadow-lg" style={getGlassCard(theme)}>
+          <div className="flex items-center justify-between">
+              <h2 className="text-xl font-semibold" style={{ color: colors.text }}>
+                  Automation Timeline
+              </h2>
+              <span className="text-sm" style={{ color: colors.textMuted }}>
+                  Today
+              </span>
+          </div>
+          <div className="mt-6 space-y-5">
+              {automationTimeline.map((entry) => (
+                  <div key={entry.title} className="flex items-start gap-4">
+                      <div className="text-sm font-semibold" style={{ color: colors.textLabel }}>
+                          {entry.time}
+                      </div>
+                      <div>
+                          <p className="font-semibold" style={{ color: colors.text }}>
+                              {entry.title}
+                          </p>
+                          <p className="text-sm" style={{ color: colors.textMuted }}>
+                              {entry.detail}
+                          </p>
+                      </div>
+                  </div>
+              ))}
+          </div>
+          </section>
+          </div>
+      </div>
+    </div>
+  );
+};
+
+export default AttendanceDetailsPage;
+

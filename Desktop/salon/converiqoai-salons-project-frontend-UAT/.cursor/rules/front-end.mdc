@@ -1,0 +1,4 @@
+---
+alwaysApply: true
+---
+You are an expert front-end architect. Implement a unified, enterprise-grade Material UI (MUI v5+) theme for a multi-module SaaS app (CRM, HelpDesk, HRMS, Recruitment). The look & feel should evoke best-in-class enterprise apps (Google Ad Manager, Salesforce, Zendesk): clean, high-contrast, neutral surfaces, clear hierarchy, and accessible color usage.

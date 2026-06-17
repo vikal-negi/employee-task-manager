@@ -1,0 +1,6 @@
+services:
+  salons-nextjs:
+    build: .
+    container_name: salons-web
+    restart: always
+    network_mode: host

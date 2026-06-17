@@ -1,0 +1,212 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3406 >>
+stream
+BT /F2 18 Tf 50 760 Td (Salon Chatbot Knowledge Base) Tj ET
+BT /F1 10 Tf 50 736 Td (Generated from 4 upload CSVs on 2026-03-31 17:02) Tj ET
+BT /F2 13 Tf 50 714 Td (Quick Actions) Tj ET
+BT /F2 10 Tf 50 688 Td (Q: Book Appointment) Tj ET
+BT /F1 10 Tf 50 675 Td (A: You can book an appointment with us by sharing the service you want, your preferred date) Tj ET
+BT /F1 10 Tf 50 662 Td (or time, and your preferred stylist if you have one.) Tj ET
+BT /F2 10 Tf 50 641 Td (Q: Services & Pricing) Tj ET
+BT /F1 10 Tf 50 628 Td (A: We currently offer Hair Services, Skin Services, and Nail Services. For Bridal or Special) Tj ET
+BT /F1 10 Tf 50 615 Td (Services, you can submit an enquiry and our team will guide you.) Tj ET
+BT /F2 10 Tf 50 594 Td (Q: Our Stylists) Tj ET
+BT /F1 10 Tf 50 581 Td (A: Our current stylist list includes Sara, Rahul, and David. If more stylists are added by) Tj ET
+BT /F1 10 Tf 50 568 Td (the superadmin, the available options will expand.) Tj ET
+BT /F2 10 Tf 50 547 Td (Q: Meet Our Stylists) Tj ET
+BT /F1 10 Tf 50 534 Td (A: You can choose from our current stylists Sara, Rahul, and David. If you want, tell us) Tj ET
+BT /F1 10 Tf 50 521 Td (your service and we can help you select the right stylist.) Tj ET
+BT /F2 10 Tf 50 500 Td (Q: Offers & Packages) Tj ET
+BT /F1 10 Tf 50 487 Td (A: Our current offers and package cards include Bridal Glow Package, Luxe Hair Revival, Gold) Tj ET
+BT /F1 10 Tf 50 474 Td (Membership, and Family Beauty Bundle.) Tj ET
+BT /F2 10 Tf 50 453 Td (Q: Memberships) Tj ET
+BT /F1 10 Tf 50 440 Td (A: We currently offer a VIP Membership Club enquiry flow. Available membership plan options) Tj ET
+BT /F1 10 Tf 50 427 Td (include Elite Diamond, Executive Gold, and Silver Classic.) Tj ET
+BT /F2 10 Tf 50 406 Td (Q: Bridal Services) Tj ET
+BT /F1 10 Tf 50 393 Td (A: We offer a Bridal / Special Services enquiry flow for wedding and event-related requests.) Tj ET
+BT /F2 10 Tf 50 372 Td (Q: Feedback) Tj ET
+BT /F1 10 Tf 50 359 Td (A: You can share your feedback here and our team will review it.) Tj ET
+BT /F2 10 Tf 50 338 Td (Q: Support) Tj ET
+BT /F1 10 Tf 50 325 Td (A: If you need help with a booking or any other issue, you can raise it here and our team) Tj ET
+BT /F1 10 Tf 50 312 Td (will assist you.) Tj ET
+BT /F2 13 Tf 50 283 Td (Services Pricing) Tj ET
+BT /F2 10 Tf 50 257 Td (Q: What services do you offer?) Tj ET
+BT /F1 10 Tf 50 244 Td (A: We currently offer Hair Services, Skin Services, and Nail Services. We also take Bridal /) Tj ET
+BT /F1 10 Tf 50 231 Td (Special Services enquiries separately.) Tj ET
+BT /F2 10 Tf 50 210 Td (Q: services) Tj ET
+BT /F1 10 Tf 50 197 Td (A: Our current in-chat service categories are Hair Services, Skin Services, and Nail) Tj ET
+BT /F1 10 Tf 50 184 Td (Services. Bridal / Special Services is available through a separate enquiry flow.) Tj ET
+BT /F2 10 Tf 50 163 Td (Q: pricing) Tj ET
+BT /F1 10 Tf 50 150 Td (A: You can use Services & Pricing to see our current service categories and pricing cards.) Tj ET
+BT /F1 10 Tf 50 137 Td (Final pricing may depend on the live service dashboard, but the in-chat examples are) Tj ET
+BT /F1 10 Tf 50 124 Td (available below.) Tj ET
+BT /F2 10 Tf 50 103 Td (Q: hair services) Tj ET
+BT /F1 10 Tf 50 90 Td (A: Our Hair Services currently include Men's Haircut, Women's Haircut, Hair Coloring, and) Tj ET
+BT /F1 10 Tf 50 77 Td (Hair Spa.) Tj ET
+BT /F2 10 Tf 50 56 Td (Q: hair) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3224 >>
+stream
+BT /F1 10 Tf 50 760 Td (A: Our Hair Services currently include Men's Haircut, Women's Haircut, Hair Coloring, and) Tj ET
+BT /F1 10 Tf 50 747 Td (Hair Spa.) Tj ET
+BT /F2 10 Tf 50 726 Td (Q: men's haircut) Tj ET
+BT /F1 10 Tf 50 713 Td (A: Our current Hair Services card shows Men's Haircut at Rs.500 for 30 minutes.) Tj ET
+BT /F2 10 Tf 50 692 Td (Q: women's haircut) Tj ET
+BT /F1 10 Tf 50 679 Td (A: Our current Hair Services card shows Women's Haircut at Rs.1,000 for 45 minutes.) Tj ET
+BT /F2 10 Tf 50 658 Td (Q: hair coloring) Tj ET
+BT /F1 10 Tf 50 645 Td (A: Our current Hair Services card shows Hair Coloring at Rs.2,500 for 150 minutes.) Tj ET
+BT /F2 10 Tf 50 624 Td (Q: hair spa) Tj ET
+BT /F1 10 Tf 50 611 Td (A: Our current Hair Services card shows Hair Spa at Rs.1,500 for 60 minutes.) Tj ET
+BT /F2 10 Tf 50 590 Td (Q: skin services) Tj ET
+BT /F1 10 Tf 50 577 Td (A: Our Skin Services currently include Basic Clean-up and Hydrafacial.) Tj ET
+BT /F2 10 Tf 50 556 Td (Q: skin) Tj ET
+BT /F1 10 Tf 50 543 Td (A: Our Skin Services currently include Basic Clean-up and Hydrafacial.) Tj ET
+BT /F2 10 Tf 50 522 Td (Q: basic clean-up) Tj ET
+BT /F1 10 Tf 50 509 Td (A: Our current Skin Services card shows Basic Clean-up at Rs.800 for 30 minutes.) Tj ET
+BT /F2 10 Tf 50 488 Td (Q: hydrafacial) Tj ET
+BT /F1 10 Tf 50 475 Td (A: Our current Skin Services card shows Hydrafacial at Rs.3,000 for 60 minutes.) Tj ET
+BT /F2 10 Tf 50 454 Td (Q: nail services) Tj ET
+BT /F1 10 Tf 50 441 Td (A: Our Nail Services currently include Classic Manicure and Spa Pedicure.) Tj ET
+BT /F2 10 Tf 50 420 Td (Q: nails) Tj ET
+BT /F1 10 Tf 50 407 Td (A: Our Nail Services currently include Classic Manicure and Spa Pedicure.) Tj ET
+BT /F2 10 Tf 50 386 Td (Q: classic manicure) Tj ET
+BT /F1 10 Tf 50 373 Td (A: Our current Nail Services card shows Classic Manicure at Rs.400 for 30 minutes.) Tj ET
+BT /F2 10 Tf 50 352 Td (Q: spa pedicure) Tj ET
+BT /F1 10 Tf 50 339 Td (A: Our current Nail Services card shows Spa Pedicure at Rs.800 for 50 minutes.) Tj ET
+BT /F2 10 Tf 50 318 Td (Q: bridal services) Tj ET
+BT /F1 10 Tf 50 305 Td (A: We offer Bridal / Special Services through a separate enquiry flow.) Tj ET
+BT /F2 10 Tf 50 284 Td (Q: beard) Tj ET
+BT /F1 10 Tf 50 271 Td (A: You can still raise a beard grooming request here, and our team can guide you further.) Tj ET
+BT /F2 10 Tf 50 250 Td (Q: makeup) Tj ET
+BT /F1 10 Tf 50 237 Td (A: Makeup-related requests are handled through our Bridal / Special Services enquiry flow.) Tj ET
+BT /F2 13 Tf 50 208 Td (Booking Support) Tj ET
+BT /F2 10 Tf 50 182 Td (Q: How do I book an appointment?) Tj ET
+BT /F1 10 Tf 50 169 Td (A: You can book an appointment by sharing the service you want, your preferred date or time,) Tj ET
+BT /F1 10 Tf 50 156 Td (and your preferred stylist if any.) Tj ET
+BT /F2 10 Tf 50 135 Td (Q: book appointment) Tj ET
+BT /F1 10 Tf 50 122 Td (A: To start your booking, tell us the service you want and your preferred slot.) Tj ET
+BT /F2 10 Tf 50 101 Td (Q: appointment) Tj ET
+BT /F1 10 Tf 50 88 Td (A: We can help you start an appointment booking. Just share your service and preferred) Tj ET
+BT /F1 10 Tf 50 75 Td (timing.) Tj ET
+BT /F2 10 Tf 50 54 Td (Q: Can I choose a stylist?) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 3161 >>
+stream
+BT /F1 10 Tf 50 760 Td (A: Yes, you can request a preferred stylist. Our current listed stylists are Sara, Rahul,) Tj ET
+BT /F1 10 Tf 50 747 Td (and David.) Tj ET
+BT /F2 10 Tf 50 726 Td (Q: feedback) Tj ET
+BT /F1 10 Tf 50 713 Td (A: You can share your feedback here and our team will review it.) Tj ET
+BT /F2 10 Tf 50 692 Td (Q: support) Tj ET
+BT /F1 10 Tf 50 679 Td (A: If you need support, you can raise your issue here and our team will help you.) Tj ET
+BT /F2 10 Tf 50 658 Td (Q: front desk) Tj ET
+BT /F1 10 Tf 50 645 Td (A: If you want front-desk assistance, you can share your issue here and our team will follow) Tj ET
+BT /F1 10 Tf 50 632 Td (up.) Tj ET
+BT /F2 10 Tf 50 611 Td (Q: contact) Tj ET
+BT /F1 10 Tf 50 598 Td (A: If you want a callback or follow-up, share your name and contact details and our team can) Tj ET
+BT /F1 10 Tf 50 585 Td (connect with you.) Tj ET
+BT /F2 10 Tf 50 564 Td (Q: bridal consultation) Tj ET
+BT /F1 10 Tf 50 551 Td (A: For bridal requests, you can submit a Bridal / Special Services enquiry and our team will) Tj ET
+BT /F1 10 Tf 50 538 Td (assist you.) Tj ET
+BT /F2 10 Tf 50 517 Td (Q: membership enquiry) Tj ET
+BT /F1 10 Tf 50 504 Td (A: For membership interest, you can use our VIP Membership Club enquiry flow.) Tj ET
+BT /F2 10 Tf 50 483 Td (Q: offers enquiry) Tj ET
+BT /F1 10 Tf 50 470 Td (A: For offers and packages, you can view the current cards and also submit an enquiry.) Tj ET
+BT /F2 13 Tf 50 441 Td (Stylists Bridal Membership) Tj ET
+BT /F2 10 Tf 50 415 Td (Q: Who are your stylists?) Tj ET
+BT /F1 10 Tf 50 402 Td (A: Our current stylists are Sara, Rahul, and David. If more stylists are added by the) Tj ET
+BT /F1 10 Tf 50 389 Td (superadmin, the list will update.) Tj ET
+BT /F2 10 Tf 50 368 Td (Q: Sara) Tj ET
+BT /F1 10 Tf 50 355 Td (A: Sara is one of our current listed stylists.) Tj ET
+BT /F2 10 Tf 50 334 Td (Q: Rahul) Tj ET
+BT /F1 10 Tf 50 321 Td (A: Rahul is one of our current listed stylists.) Tj ET
+BT /F2 10 Tf 50 300 Td (Q: David) Tj ET
+BT /F1 10 Tf 50 287 Td (A: David is one of our current listed stylists.) Tj ET
+BT /F2 10 Tf 50 266 Td (Q: Can I choose a stylist?) Tj ET
+BT /F1 10 Tf 50 253 Td (A: Yes, you can request a preferred stylist from our current list of Sara, Rahul, and David.) Tj ET
+BT /F2 10 Tf 50 232 Td (Q: bridal) Tj ET
+BT /F1 10 Tf 50 219 Td (A: We offer a Bridal / Special Services enquiry flow for wedding and event-related requests.) Tj ET
+BT /F2 10 Tf 50 198 Td (Q: bridal consultation) Tj ET
+BT /F1 10 Tf 50 185 Td (A: You can submit a bridal consultation request through our Bridal / Special Services) Tj ET
+BT /F1 10 Tf 50 172 Td (enquiry flow.) Tj ET
+BT /F2 10 Tf 50 151 Td (Q: membership) Tj ET
+BT /F1 10 Tf 50 138 Td (A: We currently offer a VIP Membership Club enquiry flow.) Tj ET
+BT /F2 10 Tf 50 117 Td (Q: VIP Membership) Tj ET
+BT /F1 10 Tf 50 104 Td (A: We currently offer a VIP Membership Club enquiry flow with plan options including Elite) Tj ET
+BT /F1 10 Tf 50 91 Td (Diamond, Executive Gold, and Silver Classic.) Tj ET
+BT /F2 10 Tf 50 70 Td (Q: Elite Diamond) Tj ET
+BT /F1 10 Tf 50 57 Td (A: Elite Diamond is one of our current membership plan options.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 1429 >>
+stream
+BT /F2 10 Tf 50 752 Td (Q: Executive Gold) Tj ET
+BT /F1 10 Tf 50 739 Td (A: Executive Gold is one of our current membership plan options.) Tj ET
+BT /F2 10 Tf 50 718 Td (Q: Silver Classic) Tj ET
+BT /F1 10 Tf 50 705 Td (A: Silver Classic is one of our current membership plan options.) Tj ET
+BT /F2 10 Tf 50 684 Td (Q: membership benefits) Tj ET
+BT /F1 10 Tf 50 671 Td (A: Our membership flow currently includes VIP Membership Club options, and our Gold) Tj ET
+BT /F1 10 Tf 50 658 Td (Membership offer card mentions 15% off all services, priority booking, and monthly styling) Tj ET
+BT /F1 10 Tf 50 645 Td (credit.) Tj ET
+BT /F2 10 Tf 50 624 Td (Q: offers) Tj ET
+BT /F1 10 Tf 50 611 Td (A: Our current offers include Bridal Glow Package, Luxe Hair Revival, Gold Membership, and) Tj ET
+BT /F1 10 Tf 50 598 Td (Family Beauty Bundle.) Tj ET
+BT /F2 10 Tf 50 577 Td (Q: Gold Membership) Tj ET
+BT /F1 10 Tf 50 564 Td (A: Gold Membership is one of our current visible offer cards.) Tj ET
+BT /F2 10 Tf 50 543 Td (Q: Bridal Glow Package) Tj ET
+BT /F1 10 Tf 50 530 Td (A: Bridal Glow Package is one of our current visible offer cards.) Tj ET
+BT /F2 10 Tf 50 509 Td (Q: Luxe Hair Revival) Tj ET
+BT /F1 10 Tf 50 496 Td (A: Luxe Hair Revival is one of our current visible offer cards.) Tj ET
+BT /F2 10 Tf 50 475 Td (Q: Family Beauty Bundle) Tj ET
+BT /F1 10 Tf 50 462 Td (A: Family Beauty Bundle is one of our current visible offer cards.) Tj ET
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000134 00000 n 
+0000000204 00000 n 
+0000000279 00000 n 
+0000000415 00000 n 
+0000003873 00000 n 
+0000004009 00000 n 
+0000007285 00000 n 
+0000007422 00000 n 
+0000010636 00000 n 
+0000010774 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+12256
+%%EOF
